@@ -49,7 +49,7 @@ class _MyDescriptionState extends State<MyDescription> {
         AnimatedTextKit(
           animatedTexts: [
             TypewriterAnimatedText(
-              'Flutter Developer',
+              'Senior Software Developer',
               textStyle: Theme.of(context).textTheme.bodyLarge?.copyWith(fontWeight: FontWeight.bold,fontSize: isLessThan500?21:28),
               speed: const Duration(milliseconds: 700),
             ),
