@@ -38,7 +38,7 @@ class About extends StatelessWidget {
           )
         ]
       ),
-      child: Text("Current role: Software Development Engineer 1", style: Theme.of(context).textTheme.labelSmall?.copyWith(
+      child: Text("Current role: Senior Software Engineer", style: Theme.of(context).textTheme.labelSmall?.copyWith(
         color: Theme.of(context).colorScheme.tertiary,
         fontWeight: FontWeight.w300,
         fontSize: 10,
